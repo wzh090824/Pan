@@ -1,0 +1,11 @@
+{
+  "name": "@pan/server",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "better-sqlite3": "^11.9.1",
+    "hono": "^4.7.4",
+    "sharp": "0.35.6"
+  }
+}
