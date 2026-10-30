@@ -1,0 +1,5 @@
+{
+  "name": "@pan/worker",
+  "private": true,
+  "type": "module"
+}
